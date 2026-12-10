@@ -1065,11 +1065,24 @@ body {
   margin-left: 8px;
   margin-right: 8px;
   font-size: 16px;
-  border: 2px solid var(--primary-colour);
   color: #fff;
   font-weight: bold;
   background: linear-gradient(90deg, rgb(255, 187, 77), rgb(177, 131, 255));
 }
+/* ---------- officer cards (divs are there for specificity CSS bullshit) ---------- */
+div .treasurer-tag {
+  background: linear-gradient(90deg, rgb(255, 187, 77), rgb(177, 131, 255));
+  color: #fff;
+}
+div .build-coach-tag {
+  background: linear-gradient(90deg, rgb(232, 216, 188), rgb(200,200,200));
+  color: #fff;
+}
+div .president-tag {
+  background: linear-gradient(90deg, rgb(255, 187, 77), rgb(100, 13, 13));
+  color: #fff;
+}
+/* ---------- */
 
 .officer-photos {
   width: 100%;
@@ -1111,10 +1124,20 @@ body {
 .mini-icon {
   width: 16px;
   height: 16px;
-  border-radius: 50%;
+  border-radius: 25%;
   background-color: var(--primary-colour);
   display: inline-block;
   margin-bottom: -2px;
   margin-top: -4px;
   margin-right: 4px;
+}
+.footer-ico {
+  width: 16px;
+  height: 16px;
+  border-radius: 25%;
+  display: inline-block;
+  margin-bottom: -2px;
+  margin-top: -4px;
+  margin-right: 4px;
+  color: black;
 }
