@@ -451,6 +451,10 @@ body {
   font-size: 14px;
   color: var(--mist);
 }
+.card .cname {
+  text-align: center;
+  padding-bottom: 4px;
+}
 .captain-card .cteam {
   font-size: 11px;
   margin-top: 6px;
@@ -1056,10 +1060,15 @@ body {
 
 .title-card {
   text-align: center;
+  border-radius: 8px;
   padding: 8px;
   margin-left: 8px;
   margin-right: 8px;
-  border: 2px dotted #000;
+  font-size: 16px;
+  border: 2px solid var(--primary-colour);
+  color: #fff;
+  font-weight: bold;
+  background: linear-gradient(90deg, rgb(255, 187, 77), rgb(177, 131, 255));
 }
 
 .officer-photos {
@@ -1097,4 +1106,15 @@ body {
 
 .card:hover .bio-btn {
   opacity: 1;
+}
+
+.mini-icon {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--primary-colour);
+  display: inline-block;
+  margin-bottom: -2px;
+  margin-top: -4px;
+  margin-right: 4px;
 }
