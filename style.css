@@ -419,7 +419,7 @@ body {
 /* ---------- captains ---------- */
 .captains-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
   gap: 12px;
 }
 .captain-card {
@@ -451,9 +451,12 @@ body {
   font-size: 14px;
   color: var(--mist);
 }
+/* .card is a more advanced prototype. */
 .card .cname {
   text-align: center;
   padding-bottom: 4px;
+  font-size: 24px;
+  margin-bottom: 8px;
 }
 .captain-card .cteam {
   font-size: 11px;
@@ -1026,28 +1029,41 @@ body {
   }
 }
 
-:root {
+:root { /* from a legacy stylesheet */
   --primary-colour: #eaaa1c;
   --secondary-colour: #640d0d;
 }
-
-.card {
+.current-officers-special-grid { /* makes a sexy ass grid for the officers */
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.card { /* makes a sexy ass card for the officers */
   border-radius: 16px;
-  border: 1px solid #fff;
   background-color: #fff;
   padding: 16px;
   transition-duration: 0.5s;
   min-width: 208px;
-  max-width: 300px;
+  width: 100%;
   height: auto;
   align-items: center;
   display: flex;
   flex-direction: column;
 }
 
+@media (max-width: 700px) { /* complicated and will break if you touch it */
+  .current-officers-special-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 460px) {
+  .current-officers-special-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .card:hover {
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-  transform: translateY(-12px);
+  transform: translateY(-10px);
 }
 
 .name {
@@ -1069,7 +1085,7 @@ body {
   font-weight: bold;
   background: linear-gradient(90deg, rgb(255, 187, 77), rgb(177, 131, 255));
 }
-/* ---------- officer cards (divs are there for specificity CSS bullshit) ---------- */
+/* ---------- officer cards (div specifier is there for specificity cause CSS cascades :O) ---------- */
 div .treasurer-tag {
   background: linear-gradient(90deg, rgb(255, 187, 77), rgb(177, 131, 255));
   color: #fff;
